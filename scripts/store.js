@@ -1,4 +1,4 @@
-export const MODULE_ID = "gm-whisper";
+export const MODULE_ID = "gm-whispers";
 const STORE_FLAG = "isWhisperStore";
 const THREAD_FLAG = "thread";
 const LAST_READ_FLAG = "lastRead";
