@@ -1,0 +1,21 @@
+{
+  "id": "gm-whispers",
+  "title": "GM Whispers",
+  "description": "Lightweight private messaging window between the GM and players, separate from the Foundry chat log.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Jo Lee"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "styles": [
+    "styles/whisper.css"
+  ]
+}
