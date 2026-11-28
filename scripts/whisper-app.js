@@ -4,8 +4,8 @@ const { ApplicationV2 } = foundry.applications.api;
 
 export class WhisperApp extends ApplicationV2 {
   static DEFAULT_OPTIONS = {
-    id: "gm-whisper-app",
-    classes: ["gm-whisper-window"],
+    id: "gm-whispers-app",
+    classes: ["gm-whispers-window"],
     tag: "section",
     window: {
       title: "GM Whisper",

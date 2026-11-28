@@ -14,7 +14,7 @@ function updateUnreadBadges() {
   const totalUnread = WhisperStore.getTotalUnread();
 
   // Update Scene Control button badge
-  const controlBtn = document.querySelector('#scene-controls [data-tool="gm-whisper"]');
+  const controlBtn = document.querySelector('#scene-controls [data-tool="gm-whispers"]');
   if (controlBtn) {
     if (totalUnread > 0) {
       controlBtn.dataset.unread = String(totalUnread);
@@ -84,8 +84,8 @@ Hooks.on("getSceneControlButtons", (controls) => {
   const tokenTools = controls?.tokens?.tools;
   if (!tokenTools) return;
 
-  tokenTools["gm-whisper"] = {
-    name: "gm-whisper",
+  tokenTools["gm-whispers"] = {
+    name: "gm-whispers",
     title: "GM Whisper (Alt+W)",
     icon: "fa-solid fa-comments",
     order: Object.keys(tokenTools).length,

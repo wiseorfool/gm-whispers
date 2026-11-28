@@ -1,9 +1,9 @@
 /* Scene Control Unread Badge */
-#scene-controls [data-tool="gm-whisper"] {
+#scene-controls [data-tool="gm-whispers"] {
   position: relative;
 }
 
-#scene-controls [data-tool="gm-whisper"][data-unread]::after {
+#scene-controls [data-tool="gm-whispers"][data-unread]::after {
   content: attr(data-unread);
   position: absolute;
   top: -4px;
@@ -44,7 +44,7 @@
 }
 
 /* ApplicationV2 Window Layout (Works Docked or Popped Out) */
-.gm-whisper-window .window-content {
+.gm-whispers-window .window-content {
   padding: 0;
   overflow: hidden;
   display: flex;
