@@ -1,0 +1,16 @@
+{
+  "id": "gm-whisper",
+  "title": "GM Whisper",
+  "description": "A Foundry VTT module for GM whispers.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "11",
+    "verified": "11"
+  },
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "styles": [
+    "styles/whisper.css"
+  ]
+}
